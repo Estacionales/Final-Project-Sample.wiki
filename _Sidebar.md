@@ -33,7 +33,7 @@
 
 # 🗣 데일리 스크럼
 
-- [7월 7일 월요일](https://)
+- [7월 7일 월요일](https://github.com/Estacionales/Final-Project-Sample/wiki/25%EB%85%84-07%EC%9B%94-07%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [7월 8일 화요일](https://)
 - [7월 9일 수요일](https://)
 - [7월 10일 목요일](https://)
