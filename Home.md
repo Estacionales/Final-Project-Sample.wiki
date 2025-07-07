@@ -1,119 +1,149 @@
-###### Likelion Front-end Bootcamp 13th
+<br>
+
+## Team. ???의 wiki에 오신 것을 환영합니다! 
+
+README에서는 다루지 않은, 다음과 같은 요소들이 기록되어 있습니다.
+
+  - 팀 스크럼 회의록
+  - 상세 개발 일정
+  - 팀 규칙
+  - 컨벤션
 
 <br>
+<br>
+<br>
+
+# 프로젝트 멤버
+
 <div align="center">
-<img src="https://배너사진">
-<br>
-<br>
-<img alt="Static Badge" src="https://img.shields.io/badge/2025.05.09~2025.05.23-%23719CF7?style=flat&label=%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EA%B8%B0%EA%B0%84">
 
-[![Static Badge](https://img.shields.io/badge/NOTION-black?style=flat&logo=notion&logoColor=white&link=https%3A%2F%2Fwww.notion.so%2F11-1b673873401a807e9ac9fc1a35199cbc)](https://노션주소) [![Static Badge](https://img.shields.io/badge/Project%20Site-%23E11900?style=flat&logo=netlify&logoColor=white)](https://배포주소)
-[![Static Badge](https://img.shields.io/badge/Twodari-%23fe6198?style=flat&logo=github&label=WiKi)](https://위키주소)
-
-</div>
-
-<br>
-<br>
-
-# TEAM NAME
-
-> ?  
-<br>
-
-> ? 
-<br>
-
-> ?
-
-<br>
-<br>
-<br>
-
-## 프로젝트 개요
-
-- ?
-- 프로젝트 기간 : 2025.07.07 ~ 2025.08.07
-
-<br>
-<br>
-
-### 기술 스택 & 협업 도구
-
-|        분류        |                                                                                                                                                                                                                                                              종류                                                                                                                                                                                                                                                               |
-| :----------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-|   **기술 스택**    | <img alt="Static Badge" src="https://img.shields.io/badge/HTML5-%23E34F26?style=flat-square&logo=html5&logoColor=white"> <img alt="Static Badge" src="https://img.shields.io/badge/CSS3-%231572B6?style=flat-square&logo=css3&logoColor=white"> <img alt="Static Badge" src="https://img.shields.io/badge/JavaScript-%23F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img alt="Static Badge" src="https://img.shields.io/badge/Tailwind%20CSS-%2306B6D4?style=flat-square&logo=tailwindcss&logoColor=white"> <br> |
-|   **개발 환경**    |                                                                                                                                         <img alt="Static Badge" src="https://img.shields.io/badge/VISUAL%20STUDIO-%231672fc?style=flat-square&logoColor=white"> <img alt="Static Badge" src="https://img.shields.io/badge/Vite-%23646CFF?style=flat-square&logo=vite&logoColor=white">                                                                                                                                          |
-|     **UI/UX**      |                                                                                                                                                                                                    <img alt="Static Badge" src="https://img.shields.io/badge/Figma-%23F24E1E?style=flat-square&logo=figma&logoColor=white">                                                                                                                                                                                                     |
-| **소스 코드 관리** |                                                                                                                                                                                                   <img alt="Static Badge" src="https://img.shields.io/badge/GitHub-%23181717?style=flat-square&logo=github&logoColor=white">                                                                                                                                                                                                    |
-|  **커뮤니케이션**  |                                                                                                                                     <img alt="Static Badge" src="https://img.shields.io/badge/Discord-%235865F2?style=flat-square&logo=discord&logoColor=white"> <img alt="Static Badge" src="https://img.shields.io/badge/Notion-%23000000?style=flat-square&logo=notion&logoColor=white">                                                                                                                                     |
-|      **배포**      |                                                                                                                                                                                                  <img alt="Static Badge" src="https://img.shields.io/badge/Netlify-%2300C7B7?style=flat-square&logo=netlify&logoColor=white">                                                                                                                                                                                                   |
-
-<br>
-<br>
-
-### 팀원 소개
-
-<div>
-
-|                                               **?**                                                |                                               **?**                                                |                                               **?**                                                |                                               **남상호**                                                |
+|                                       **?**<br>?                                       |                                           **?**<br>?                                            |                                           **?**<br>?                                            |                                           **남상호**<br>?                                            |
 | :-----------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------: |
-| <img src="" width="120"> | <img src="" width="120"> | <img src="" width="120"> | <img src="https://github.com/user-attachments/assets/095b73b0-e945-401d-a51a-daa948d1165f" width="120"> |
+| <img src="https://" width="120"> | <img src="https://" width="120"> | <img src="https://" width="120"> | <img src="https://" width="120"> |
 |                                 [@?](https://github.com/)                                  |                               [@?](https://github.com/)                                |                                [@?](https://github.com/)                                 |                            [@Estacionales](https://github.com/Estacionales)                             |
-|                                                  팀장                                                   |                                                  팀원                                                   |                                                  팀원                                                   |                                                  팀원                                                   |
+|                                          ?                                           |                                          ?                                           |                                            ?                                            |                                         ?                                          |
 
 </div>
 
 <br>
 <br>
+<br>
 
-### 역할 분배
+# 컨벤션
 
-| 이름   | 역할                                                                                          |
-| ------ | --------------------------------------------------------------------------------------------- |
-| ? | ? |
-| ? |  ?                  |
-| ? | ?                                          |
-| 남상호 | ?                                   |
+## 1. Git Commit
+
+**`커밋 메세지 : 설명 #이슈 번호`**
+
+**ex ) `remove : 로그인 페이지 파일 삭제 #1`**
+
+| **커밋메시지** | **이슈 설명** |
+| --- | --- |
+| init : | 초기 프로젝트 설정 |
+| feat : | 기능 추가 및 기존 기능 변경 |
+| remove : | 파일 또는 코드 삭제 |
+| fix : | 버그 및 오류 수정 |
+| docs : | 문서 관련 수정 (예: [README.md](http://readme.md/), json 파일), 라이브러리 설치 (코드 수정 없음) |
+| style :  | CSS 등 사용자 UI 디자인 변경 |
+| refactor : | 코드 리팩토링 (기능 변화 없음) |
+| test :  | 테스트 코드 추가, 삭제, 변경 (제품 코드 수정 없음) |
+| ci :  | npm 모듈 설치 등 CI 관련 작업 |
+| chore : | 빌드 수정, 패키지 매니저 설정 등 운영 코드 변경 없음 |
+| src : | 이미지, 아이콘 등 소스파일 추가 및 수정 |
+| rename : | 파일 혹은 폴더명 수정 또는 이동 |
+| comment : | 필요한 주석 추가 및 변경 |
 
 <br>
 <br>
 
-## 주요 기능
+## 2. Git Branch
 
-- 
+**`feature/이슈번호-기능/ 해당 개발자 이름`**
+
+**ex ) `feature/1-login/sangho`**
+
+- main: 배포 가능한 안정적인 코드.
+- dev: 최신 개발 상태를 유지하는 브랜치.
+- feature: 새로운 기능 개발을 위한 브랜치.
 
 <br>
 <br>
 
-## 프로젝트 구조
+## 3. Git PR
 
+```markdown
+## PR 유형
+- [] 새로운 기능 추가
+- [] 버그 수정
+- [] CSS 등 사용자 UI 디자인 변경
+- [] 코드에 영향을 주지 않는 변경사항(오타 수정, 탭 사이즈 변경, 변수명 변경)
+- [] 코드 리팩토링
+- [] 주석 추가 및 수정
+- [] 문서 수정
+- [] 테스트 추가, 테스트 리팩토링
+- [] 빌드 부분 혹은 패키지 매니저 수정
+- [] 파일 혹은 폴더명 수정
+- [] 파일 혹은 폴더 삭제
+
+## PR 체크리스트
+<!-- PR이 다음 요구 사항을 충족하는지 확인하세요. -->
+- [] 커밋 메시지 컨벤션에 맞게 작성했습니다.
+- [] 변경 사항에 대한 테스트를 했습니다.(버그 수정/기능에 대한 테스트).
+
+### PR 상세
+
+## 이슈
+<!-- 이슈 키워드와 함께 #을 입력한 후 이슈 번호를 선택해주세요. -->
+<!-- 에시 : resolves #1 -->
+resolves #
 ```
 
 
 
+<br>
+<br>
+
+
+## 4. Code
+
+
+**`code 변수명 명명방식`**
+
+| 코드 컨벤션 | 컨벤션 설명 | 예시 |
+| --- | --- | --- |
+| 변수 / 함수 | 카멜 케이스 (camelCase) | `userName`, `calculateTotal` |
+| 클래스 | 파스칼 케이스 (PascalCase) | `UserAccount`, `PaymentProcessor` |
+| 이벤트 함수 | on + 이벤트 명 | `onClick`, `onSubmit`, `onButtonClick` |
+| 인터페이스 | I + 이름 | `interface IComponent { }` |
+| 타입 별칭 | T + 이름 | `type TUserInfo = { }` |
+
+<br>
+
+**`code 작성방식 : 화살표 함수 사용`**
+
+```jsx
+if (a == 100) return true;
+
+if (a == 100) {
+  return true;
+}
+
+const App = function () {. -> 기본 funtioin 사용 ❌
+  return <h1>Hello</h1>;
+}; 
+
+const App = () => <h1>Hello</h1>;  -> 화살표 함수 사용 ✅
 ```
 
-<br>
-<br>
-
-## 페이지 구성
-
-### [공통 UI]
-
-- 
-
-|                                        Components                                         |
-| :---------------------------------------------------------------------------------------: |
-|  |
 
 <br>
 <br>
 
-## 프로젝트 후기
+## 5. File Naming
 
-### 🙋🏻 남상호
+파일 네이밍은 `snake_case` 로 작성 
 
->asdf
+**ex ) `main_banner_xl_01.webp`**
 
 <br>
-
+<br>
